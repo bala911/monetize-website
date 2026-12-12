@@ -1,0 +1,49 @@
+# Generated from src/htaccess.njk at build time: edit the template, never the deployed file.
+# LiteSpeed (ChemiCloud) reads this as Apache would. The site is static: nothing here may run code.
+# mod_headers is required on purpose (no <IfModule>): if it were missing, the server should fail
+# loudly rather than serve the site without its security headers.
+
+# No directory listings, no CGI, no server-side includes.
+Options -Indexes -ExecCGI -Includes
+
+# No server code ever runs, even if a file is planted (the sister site was re-infected through
+# planted PHP in June 2026). Layer 1: refuse the request, any letter case, and also a double extension
+# such as x.php.jpg (some servers run it as PHP). Layer 2: no handler, served as text.
+<FilesMatch "(?i)\.(php\d*|pht|phtml|phar|pl|py|cgi|sh|asp|aspx|jsp|shtml|shtm|stm)(\.|$)">
+  Require all denied
+</FilesMatch>
+RemoveHandler .php .pht .phtml .php5 .php7 .php8 .phar .shtml
+AddType text/plain .php .phtml .phar
+
+# Dotfiles (/.env, /.git/config) answer 404; /.well-known/ stays reachable.
+RedirectMatch 404 "/\.(?!well-known/)"
+
+# Security headers (spec §6). The same five are set by a Cloudflare response-header Transform Rule
+# (docs/runbooks/cloudflare-settings.md). CSP mode comes from src/_data/csp.js: its `committed` value,
+# which CSP_ENFORCE=1 or CSP_ENFORCE=0 overrides for one build.
+# HSTS is set at Cloudflare only (SSL/TLS > Edge Certificates), never here, so there is one source.
+Header always set Content-Security-Policy-Report-Only "default-src 'none'; script-src 'self' https://challenges.cloudflare.com; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://dns.google https://cloudflare-dns.com; frame-src https://challenges.cloudflare.com; form-action 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests"
+Header always set X-Content-Type-Options "nosniff"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+Header always set Cross-Origin-Opener-Policy "same-origin"
+
+# HTML: always revalidated at the browser; Cloudflare's edge cache is set in the dashboard.
+# Early Hints: Cloudflare turns the preload Link header into a 103 response.
+<FilesMatch "\.html$">
+  Header set Cache-Control "public, max-age=0, must-revalidate"
+  Header always set Link "</css/site.css>; rel=preload; as=style"
+  # Phase 3 adds the subset WOFF2 font; then uncomment and fill in its path:
+  # Header always add Link "</assets/fonts/FONT.woff2>; rel=preload; as=font; type=\"font/woff2\"; crossorigin"
+</FilesMatch>
+
+# CSS and JS: one hour, as file names are not fingerprinted yet (phase 3 may add fingerprints, then
+# these can be cached for a year as immutable).
+<FilesMatch "\.(css|js|mjs)$">
+  Header set Cache-Control "public, max-age=3600"
+</FilesMatch>
+
+# Images and fonts: 30 days.
+<FilesMatch "\.(avif|webp|png|jpg|jpeg|svg|ico|woff2)$">
+  Header set Cache-Control "public, max-age=2592000"
+</FilesMatch>

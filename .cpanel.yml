@@ -1,0 +1,7 @@
+---
+# /.well-known holds certificate checks and /email-assets holds the live email signature logo:
+# neither comes from the build, so --delete must leave both alone.
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/monetizebh/public_html/
+    - /bin/rsync -a --delete --exclude '/.well-known/' --exclude '/email-assets/' _site/ $DEPLOYPATH
