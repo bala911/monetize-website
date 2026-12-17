@@ -46,21 +46,13 @@ RewriteRule ^ - [R=405,L]
 RewriteCond %{HTTP_HOST} ^www\.monetizebh\.com$ [NC]
 RewriteRule ^ https://monetizebh.com%{REQUEST_URI} [R=301,L]
 
-# Pages that do not exist get the site's own page, with a real 404. The page itself also answers 404 when
-# asked for by name: LiteSpeed would otherwise hand the 200 of a direct visit to missing pages requested at
-# the same moment (seen live 18 Dec 2026), and search engines would read them as real pages.
-RewriteCond %{ENV:REDIRECT_STATUS} ^$
-RewriteRule ^404\.html$ - [R=404,L]
-ErrorDocument 404 /404.html
-ErrorDocument 403 /404.html
-ErrorDocument 405 /404.html
+# Pages that do not exist get the site's own page, with a real 404. The page has a fingerprinted name nobody
+# requests: LiteSpeed hands the 200 of a direct visit to the error page to missing pages asked for soon after
+# (seen live 18 Dec 2026), and search engines would then read them as real pages.
+ErrorDocument 404 /notfound.16c98f365d.html
+ErrorDocument 403 /notfound.16c98f365d.html
+ErrorDocument 405 /notfound.16c98f365d.html
 
-# Edge check: answers only when the request arrives from Cloudflare's published addresses. If it answers
-# through monetizebh.com, the server sees Cloudflare's address and the whole site can be closed to
-# everything else (decision 0006, origin lock).
-<Files "edge-check.txt">
-  Require ip 173.245.48.0/20 103.21.244.0/22 103.22.200.0/22 103.31.4.0/22 141.101.64.0/18 108.162.192.0/18 190.93.240.0/20 188.114.96.0/20 197.234.240.0/22 198.41.128.0/17 162.158.0.0/15 104.16.0.0/13 104.24.0.0/14 172.64.0.0/13 131.0.72.0/22 2400:cb00::/32 2606:4700::/32 2803:f800::/32 2405:b500::/32 2405:8100::/32 2a06:98c0::/29 2c0f:f248::/32
-</Files>
 
 # Text is compressed on the way out (Cloudflare also compresses at its edge).
 <IfModule mod_deflate.c>
