@@ -9,10 +9,10 @@ Options -Indexes -ExecCGI -Includes
 # No server code ever runs, even if a file is planted (the sister site was re-infected through
 # planted PHP in June 2026). Layer 1: refuse the request, any letter case, and also a double extension
 # such as x.php.jpg (some servers run it as PHP). Layer 2: no handler, served as text.
-<FilesMatch "(?i)\.(php\d*|pht|phtml|phar|pl|py|cgi|sh|asp|aspx|jsp|shtml|shtm|stm)(\.|$)">
+<FilesMatch "(?i)\.(php\d*|phps|phpt|pht|phtml|phar|inc|pl|py|cgi|sh|asp|aspx|jsp|shtml|shtm|stm)(\.|$)">
   Require all denied
 </FilesMatch>
-RemoveHandler .php .pht .phtml .php5 .php7 .php8 .phar .shtml
+RemoveHandler .php .phps .phpt .pht .phtml .php5 .php7 .php8 .phar .inc .shtml
 AddType text/plain .php .phtml .phar
 
 # Dotfiles (/.env, /.git/config) answer 404; /.well-known/ stays reachable.
@@ -49,9 +49,9 @@ RewriteRule ^ https://monetizebh.com%{REQUEST_URI} [R=301,L]
 # Pages that do not exist get the site's own page, with a real 404. The page has a fingerprinted name nobody
 # requests: LiteSpeed hands the 200 of a direct visit to the error page to missing pages asked for soon after
 # (seen live 18 Dec 2026), and search engines would then read them as real pages.
-ErrorDocument 404 /notfound.16c98f365d.html
-ErrorDocument 403 /notfound.16c98f365d.html
-ErrorDocument 405 /notfound.16c98f365d.html
+ErrorDocument 404 /notfound.15f9faa5a0.html
+ErrorDocument 403 /notfound.15f9faa5a0.html
+ErrorDocument 405 /notfound.15f9faa5a0.html
 
 
 # Text is compressed on the way out (Cloudflare also compresses at its edge).
@@ -64,7 +64,7 @@ ErrorDocument 405 /notfound.16c98f365d.html
 <FilesMatch "\.html$">
   Header set Cache-Control "public, max-age=0, must-revalidate"
   Header always set Link "</assets/site.f8d36e0644.css>; rel=preload; as=style"
-  Header always add Link "</assets/inter-tight.77fefe8ca1.woff2>; rel=preload; as=font; type=\"font/woff2\"; crossorigin"
+  Header always add Link "</assets/inter-tight.77fefe8ca1.woff2>; rel=preload; as=font; type=font/woff2; crossorigin"
 </FilesMatch>
 
 # Styles, scripts, the scene, the font and the logo are named by their content (site.3f2a91c0d4.css), so a
