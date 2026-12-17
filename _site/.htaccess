@@ -45,7 +45,7 @@ ErrorDocument 404 /404.html
 # Early Hints: Cloudflare turns the preload Link headers into a 103 response.
 <FilesMatch "\.html$">
   Header set Cache-Control "public, max-age=0, must-revalidate"
-  Header always set Link "</assets/site.444b9b0a88.css>; rel=preload; as=style"
+  Header always set Link "</assets/site.f8d36e0644.css>; rel=preload; as=style"
   Header always add Link "</assets/inter-tight.77fefe8ca1.woff2>; rel=preload; as=font; type=\"font/woff2\"; crossorigin"
 </FilesMatch>
 
