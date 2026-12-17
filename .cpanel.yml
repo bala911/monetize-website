@@ -1,7 +1,8 @@
 ---
-# /.well-known holds certificate checks and /email-assets holds the live email signature logo:
-# neither comes from the build, so --delete must leave both alone.
+# /.well-known holds certificate checks and /email-assets holds the live email signature logo: --delete must
+# leave what is already there alone. The build adds /.well-known/security.txt, which is copied in (P protects
+# the server's own files there from deletion, it does not stop new ones arriving).
 deployment:
   tasks:
     - export DEPLOYPATH=/home/monetizebh/public_html/
-    - /bin/rsync -a --delete --exclude '/.well-known/' --exclude '/email-assets/' _site/ $DEPLOYPATH
+    - /bin/rsync -a --delete --filter 'P /.well-known/**' --exclude '/email-assets/' _site/ $DEPLOYPATH
