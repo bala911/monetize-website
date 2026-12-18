@@ -2,4 +2,4 @@ Contact: https://monetizebh.com/contact/
 Policy: https://monetizebh.com/report-a-security-issue/
 Canonical: https://monetizebh.com/.well-known/security.txt
 Preferred-Languages: en
-Expires: 2027-12-18T09:31:38Z
+Expires: 2027-12-18T09:47:15Z
