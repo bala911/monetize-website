@@ -46,12 +46,17 @@ RewriteRule ^ - [R=405,L]
 RewriteCond %{HTTP_HOST} ^www\.monetizebh\.com$ [NC]
 RewriteRule ^ https://monetizebh.com%{REQUEST_URI} [R=301,L]
 
+# The June 2026 hack left about 26,000 spam addresses under /shop/ in Google's memory (Search Console, 18 Dec
+# 2026). "Gone" (410) tells search engines to drop them for good, faster than "not found".
+RewriteRule ^shop(/|$) - [G,L]
+
 # Pages that do not exist get the site's own page, with a real 404. The page has a fingerprinted name nobody
 # requests: LiteSpeed hands the 200 of a direct visit to the error page to missing pages asked for soon after
 # (seen live 18 Dec 2026), and search engines would then read them as real pages.
-ErrorDocument 404 /notfound.15f9faa5a0.html
-ErrorDocument 403 /notfound.15f9faa5a0.html
-ErrorDocument 405 /notfound.15f9faa5a0.html
+ErrorDocument 404 /notfound.1c10423410.html
+ErrorDocument 403 /notfound.1c10423410.html
+ErrorDocument 405 /notfound.1c10423410.html
+ErrorDocument 410 /notfound.1c10423410.html
 
 
 # Text is compressed on the way out (Cloudflare also compresses at its edge).
