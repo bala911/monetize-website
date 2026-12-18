@@ -1,0 +1,53 @@
+# Monetize Consulting
+
+> A Bahrain IT company that builds websites, custom software and apps, and runs hosting, business email and security for companies across the GCC.
+
+Monetize Consulting W.L.L is based in Salmabad, Kingdom of Bahrain, and works with companies across the GCC. Office hours are Sunday to Thursday, 9:00 to 18:00 (Bahrain time).
+
+## Services
+
+### Development
+- [Web development](https://monetizebh.com/web-development/): We design and build company websites and online shops in Bahrain, in English and Arabic, fast on any phone, and registered in your company’s name.
+- [Custom software](https://monetizebh.com/custom-software/): Custom software built in Bahrain around the way your company runs: quotations, invoices, stock, projects and approvals in one place.
+- [Mobile apps](https://monetizebh.com/mobile-apps/): We design and build iPhone and Android apps in Bahrain, from the first sketch to the App Store and Google Play.
+- [Business launch platform](https://monetizebh.com/business-launch/): For a new company in Bahrain: your domain, website, business email and Google listing set up together, so you start looking established.
+- [Integrations](https://monetizebh.com/integrations/): Payments, WhatsApp, SMS, email, shipping and accounting joined to your website or app in Bahrain, so nobody types the same information twice.
+
+### Design
+- [Brand identity](https://monetizebh.com/brand-identity/): Logo and brand identity design in Bahrain: a logo, typefaces and colors that work together, and a guide that keeps them consistent everywhere.
+- [Annual reports](https://monetizebh.com/annual-reports/): Annual report design in Bahrain for companies and organizations, in print and on screen, in English and Arabic.
+- [Company profiles and pitch decks](https://monetizebh.com/company-profiles/): Company profile and pitch deck design in Bahrain, for tenders, investors and first meetings, in English and Arabic.
+
+### Visibility
+- [Search engine optimization (SEO)](https://monetizebh.com/seo/): SEO services in Bahrain: we help your company appear on Google and other search engines for the searches that bring in work.
+- [AI search visibility](https://monetizebh.com/ai-search/): We make your company easier for ChatGPT, Gemini and other AI assistants to find, understand and describe correctly, in English and Arabic.
+
+### Hosting
+- [Web hosting](https://monetizebh.com/web-hosting/): Web hosting, domains and security certificates looked after from Bahrain, so your website stays up and stays in your company’s name.
+- [Business email](https://monetizebh.com/business-email/): Business email set up and looked after in Bahrain: an address at your own domain for every person, shared calendars, and mail that reaches the inbox.
+- [Cloud and application hosting](https://monetizebh.com/cloud-hosting/): Cloud hosting in Bahrain for web applications, portals and business systems, on servers that grow when you need them and are looked after for you.
+
+### Security
+- [Security assessments](https://monetizebh.com/security-assessments/): Security assessments and penetration testing in Bahrain: we check your websites, email and accounts for the gaps attackers look for, in plain language.
+- [Email and account security](https://monetizebh.com/account-security/): We protect your company’s email and online accounts in Bahrain, so a stolen password or a convincing fake email doesn’t turn into a lost payment.
+- [Website security and recovery](https://monetizebh.com/site-security/): Website security in Bahrain: we protect company websites, and when one is hacked we clean it, restore it and close the way in.
+
+### Automation
+- [Digital strategy](https://monetizebh.com/digital-strategy/): IT consulting in Bahrain: we help you decide where technology will save real time and money, then set out a plan you can follow one step at a time.
+- [WhatsApp automation](https://monetizebh.com/whatsapp-automation/): WhatsApp automation for Bahrain companies: routine questions answered straight away, inquiries sent to the right person, nothing left unread.
+- [Renewal tracking](https://monetizebh.com/renewal-tracking/): A system that watches every renewal your company depends on, from work permits and residence permits to your commercial registration, and warns you in time.
+- [Invoice and receipt reading](https://monetizebh.com/invoice-reading/): Staff photograph or forward a bill and it’s read automatically: supplier, date, items, VAT and total, checked and sent into your accounting system.
+- [Payment reminders](https://monetizebh.com/payment-reminders/): Reminders that follow up unpaid invoices by email and WhatsApp on the schedule you choose, and stop as soon as the payment arrives.
+
+## Company
+
+- [About us](https://monetizebh.com/about-us/): Monetize Consulting was founded in Bahrain in 2024 to give companies one dependable team for their software, design, hosting and security.
+- [Our work](https://monetizebh.com/work/): Websites, apps and systems we built for some of the best-known names in Bahrain and the Gulf.
+- [Where we work](https://monetizebh.com/where-we-work/): Our office is in Bahrain, where most of our clients are, and we also take on projects for companies in the UAE and elsewhere in the Gulf.
+- [Contact](https://monetizebh.com/contact/): Tell us a little about your company and what you need. Monetize Consulting, Salmabad, Bahrain. We read every message and reply as soon as we can.
+
+## Insights
+
+- [UAE e-invoicing: what changes, who it covers and the official dates](https://monetizebh.com/insights/uae-e-invoicing/): UAE e-invoicing starts for large firms on January 1, 2027. The official phases, who is covered, what to prepare, and what Bahrain firms should check.
+- [Why your quotations and invoices land in clients’ spam folders, and how to fix it](https://monetizebh.com/insights/emails-landing-in-spam/): Why company emails with quotes and invoices end up in spam, what SPF, DKIM and DMARC mean in plain words, and the order to fix things in.
+- [Your company website has been hacked: what to do first, and in what order](https://monetizebh.com/insights/website-hacked-what-to-do/): Spam pages in Google, redirects to casino sites or a browser warning on your site. The steps to take, in order, and how to stop it happening again.

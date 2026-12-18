@@ -22,7 +22,7 @@ RedirectMatch 404 "/\.(?!well-known/)"
 # (docs/runbooks/cloudflare-settings.md). CSP mode comes from src/_data/csp.js: its `committed` value,
 # which CSP_ENFORCE=1 or CSP_ENFORCE=0 overrides for one build.
 # HSTS is set at Cloudflare only (SSL/TLS > Edge Certificates), never here, so there is one source.
-Header always set Content-Security-Policy "default-src 'none'; script-src 'self' https://challenges.cloudflare.com; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src https://challenges.cloudflare.com; form-action 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests"
+Header always set Content-Security-Policy "default-src 'none'; script-src 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://cloudflareinsights.com; frame-src https://challenges.cloudflare.com; form-action 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests"
 Header always set X-Content-Type-Options "nosniff"
 Header always set Referrer-Policy "strict-origin-when-cross-origin"
 Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
@@ -53,10 +53,10 @@ RewriteRule ^shop(/|$) - [G,L]
 # Pages that do not exist get the site's own page, with a real 404. The page has a fingerprinted name nobody
 # requests: LiteSpeed hands the 200 of a direct visit to the error page to missing pages asked for soon after
 # (seen live 18 Dec 2026), and search engines would then read them as real pages.
-ErrorDocument 404 /notfound.160501f823.html
-ErrorDocument 403 /notfound.160501f823.html
-ErrorDocument 405 /notfound.160501f823.html
-ErrorDocument 410 /notfound.160501f823.html
+ErrorDocument 404 /notfound.2d38fd8d2f.html
+ErrorDocument 403 /notfound.2d38fd8d2f.html
+ErrorDocument 405 /notfound.2d38fd8d2f.html
+ErrorDocument 410 /notfound.2d38fd8d2f.html
 
 
 # Text is compressed on the way out (Cloudflare also compresses at its edge).

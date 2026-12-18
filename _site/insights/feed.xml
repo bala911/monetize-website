@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Monetize Consulting Insights</title>
+  <subtitle>Practical notes from our work on websites, business email, security and company systems, written for the people who run them.</subtitle>
+  <link rel="self" href="https://monetizebh.com/insights/feed.xml"/>
+  <link rel="alternate" type="text/html" href="https://monetizebh.com/insights/"/>
+  <id>https://monetizebh.com/insights/</id>
+  <updated>2026-12-18T00:00:00+03:00</updated>
+  <author><name>Monetize Consulting</name><uri>https://monetizebh.com/</uri></author>
+  <icon>https://monetizebh.com/favicon.png</icon>
+  <entry>
+    <title>UAE e-invoicing: what changes, who it covers and the official dates</title>
+    <link rel="alternate" href="https://monetizebh.com/insights/uae-e-invoicing/"/>
+    <id>https://monetizebh.com/insights/uae-e-invoicing/</id>
+    <published>2026-12-18T00:00:00+03:00</published>
+    <updated>2026-12-18T00:00:00+03:00</updated>
+    <summary>UAE e-invoicing starts for large firms on January 1, 2027. The official phases, who is covered, what to prepare, and what Bahrain firms should check.</summary>
+  </entry>
+  <entry>
+    <title>Why your quotations and invoices land in clients’ spam folders, and how to fix it</title>
+    <link rel="alternate" href="https://monetizebh.com/insights/emails-landing-in-spam/"/>
+    <id>https://monetizebh.com/insights/emails-landing-in-spam/</id>
+    <published>2026-12-18T00:00:00+03:00</published>
+    <updated>2026-12-18T00:00:00+03:00</updated>
+    <summary>Why company emails with quotes and invoices end up in spam, what SPF, DKIM and DMARC mean in plain words, and the order to fix things in.</summary>
+  </entry>
+  <entry>
+    <title>Your company website has been hacked: what to do first, and in what order</title>
+    <link rel="alternate" href="https://monetizebh.com/insights/website-hacked-what-to-do/"/>
+    <id>https://monetizebh.com/insights/website-hacked-what-to-do/</id>
+    <published>2026-12-18T00:00:00+03:00</published>
+    <updated>2026-12-18T00:00:00+03:00</updated>
+    <summary>Spam pages in Google, redirects to casino sites or a browser warning on your site. The steps to take, in order, and how to stop it happening again.</summary>
+  </entry>
+</feed>
