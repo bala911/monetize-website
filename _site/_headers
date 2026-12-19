@@ -28,11 +28,11 @@
   Cache-Control: public, max-age=2592000
 
 /
-  Link: </assets/site.4ccb9669e8.css>; rel=preload; as=style
+  Link: </assets/site.860dbe0716.css>; rel=preload; as=style
   Link: </assets/inter-tight.77fefe8ca1.woff2>; rel=preload; as=font; type=font/woff2; crossorigin
 
 /*/
-  Link: </assets/site.4ccb9669e8.css>; rel=preload; as=style
+  Link: </assets/site.860dbe0716.css>; rel=preload; as=style
   Link: </assets/inter-tight.77fefe8ca1.woff2>; rel=preload; as=font; type=font/woff2; crossorigin
 
 /assets/*

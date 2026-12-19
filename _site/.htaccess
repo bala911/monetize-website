@@ -53,10 +53,10 @@ RewriteRule ^shop(/|$) - [G,L]
 # Pages that do not exist get the site's own page, with a real 404. The page has a fingerprinted name nobody
 # requests: LiteSpeed hands the 200 of a direct visit to the error page to missing pages asked for soon after
 # (seen live 18 Dec 2026), and search engines would then read them as real pages.
-ErrorDocument 404 /notfound.435ed60d4f.html
-ErrorDocument 403 /notfound.435ed60d4f.html
-ErrorDocument 405 /notfound.435ed60d4f.html
-ErrorDocument 410 /notfound.435ed60d4f.html
+ErrorDocument 404 /notfound.127cb0878b.html
+ErrorDocument 403 /notfound.127cb0878b.html
+ErrorDocument 405 /notfound.127cb0878b.html
+ErrorDocument 410 /notfound.127cb0878b.html
 
 
 # Text is compressed on the way out (Cloudflare also compresses at its edge).
@@ -68,7 +68,7 @@ ErrorDocument 410 /notfound.435ed60d4f.html
 # Early Hints: Cloudflare turns the preload Link headers into a 103 response.
 <FilesMatch "\.html$">
   Header set Cache-Control "public, max-age=0, must-revalidate"
-  Header always set Link "</assets/site.4ccb9669e8.css>; rel=preload; as=style"
+  Header always set Link "</assets/site.860dbe0716.css>; rel=preload; as=style"
   Header always add Link "</assets/inter-tight.77fefe8ca1.woff2>; rel=preload; as=font; type=font/woff2; crossorigin"
 </FilesMatch>
 
