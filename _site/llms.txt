@@ -48,6 +48,7 @@ Monetize Consulting W.L.L is based in Salmabad, Kingdom of Bahrain, and works wi
 
 ## Insights
 
+- [Choosing a web design company in Bahrain: the questions to ask](https://monetizebh.com/insights/choosing-a-web-design-company-in-bahrain/): Before you hire a web design company in Bahrain, ask who owns the domain, what the quote covers, how Arabic works and what happens after launch.
 - [UAE e-invoicing: what changes, who it covers and the official dates](https://monetizebh.com/insights/uae-e-invoicing/): UAE e-invoicing starts for large firms on January 1, 2027. The official phases, who is covered, what to prepare, and what Bahrain firms should check.
 - [Why your quotations and invoices land in clients’ spam folders, and how to fix it](https://monetizebh.com/insights/emails-landing-in-spam/): Why company emails with quotes and invoices end up in spam, what SPF, DKIM and DMARC mean in plain words, and the order to fix things in.
 - [Your company website has been hacked: what to do first, and in what order](https://monetizebh.com/insights/website-hacked-what-to-do/): Spam pages in Google, redirects to casino sites or a browser warning on your site. The steps to take, in order, and how to stop it happening again.
