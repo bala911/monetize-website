@@ -4,6 +4,8 @@
 
 Monetize Consulting W.L.L is based in Salmabad, Kingdom of Bahrain, and works with companies across the GCC. Office hours are Sunday to Thursday, 9:00 to 18:00 (Bahrain time).
 
+Full text of every service page and article: https://monetizebh.com/llms-full.txt
+
 ## Services
 
 ### Development
@@ -48,6 +50,14 @@ Monetize Consulting W.L.L is based in Salmabad, Kingdom of Bahrain, and works wi
 
 ## Insights
 
+- [Spotting a fake supplier invoice email before you pay it](https://monetizebh.com/insights/spotting-a-fake-supplier-invoice-email/): How to spot a fake invoice email from a supplier: how the fraud works, the warning signs, checking the sender, and a payment routine that stops it.
+- [Choosing a web hosting plan for a Bahrain company: what actually matters](https://monetizebh.com/insights/choosing-a-web-hosting-plan-bahrain/): What to look for in web hosting in Bahrain: who owns the account, backups, certificates, supported software, speed for Gulf visitors and where data sits.
+- [How Google decides which local companies to show, and what you control](https://monetizebh.com/insights/how-google-ranks-local-companies/): Google ranks local results on relevance, distance and prominence. What each one means for local search ranking in Bahrain, and the parts you can improve.
+- [Bahrain PDPL and your website: consent, cookies and contact forms](https://monetizebh.com/insights/bahrain-pdpl-website-consent-cookies-forms/): What Bahrain’s Personal Data Protection Law and its 2022 orders say about website consent, cookie walls, contact forms, breaches and penalties.
+- [Year-end IT tidy-up: a checklist for Bahrain offices](https://monetizebh.com/insights/year-end-it-checklist-bahrain-offices/): A year-end IT checklist for Bahrain offices: old staff accounts, renewals, a real backup test, passwords, device updates, licenses and domain records.
+- [What drives the cost of a company website in Bahrain](https://monetizebh.com/insights/what-drives-website-cost-in-bahrain/): Why website quotes in Bahrain vary so much: pages, languages, content, features, ecommerce, hosting, support and ownership, and what to settle first.
+- [Google Workspace or Microsoft 365 for a small company in Bahrain](https://monetizebh.com/insights/google-workspace-or-microsoft-365-bahrain/): How a small Bahrain company can choose between Google Workspace and Microsoft 365: Office files, storage, shared mailboxes, security and the questions to ask.
+- [Two-step sign-in for every company account: where to start](https://monetizebh.com/insights/two-step-sign-in-for-company-accounts/): Which company accounts to protect first, which two-step methods are strongest, how to switch it on in Google Workspace and Microsoft 365, and lost phones.
 - [Choosing a web design company in Bahrain: the questions to ask](https://monetizebh.com/insights/choosing-a-web-design-company-in-bahrain/): Before you hire a web design company in Bahrain, ask who owns the domain, what the quote covers, how Arabic works and what happens after launch.
 - [UAE e-invoicing: what changes, who it covers and the official dates](https://monetizebh.com/insights/uae-e-invoicing/): UAE e-invoicing starts for large firms on January 1, 2027. The official phases, who is covered, what to prepare, and what Bahrain firms should check.
 - [Why your quotations and invoices land in clients’ spam folders, and how to fix it](https://monetizebh.com/insights/emails-landing-in-spam/): Why company emails with quotes and invoices end up in spam, what SPF, DKIM and DMARC mean in plain words, and the order to fix things in.
