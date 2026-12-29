@@ -1140,6 +1140,136 @@ Start a project
 
 ## Insights
 
+### How to register a .bh domain, and who should own it
+URL: https://monetizebh.com/insights/how-to-register-a-bh-domain/
+Updated: 2026-12-29
+
+Getting a .bh address is straightforward. Whose name goes on the registration is the part that causes trouble years later, so it deserves as much thought as the name itself.
+A .bh address tells visitors at a glance that a company is based in Bahrain. Getting one is not difficult, but .bh domain registration has a few rules that catch people out, and the question of whose name goes on the registration matters far more than most companies realize. This guide covers both, using the registry’s own rules and FAQ.
+Who runs .bh
+The .bh country code is managed by the Telecommunications Regulatory Authority (TRA). It also manages the subdomains such as .com.bh, and the Arabic domain for Bahrain.
+You do not register directly with the TRA. You choose an accredited registrar, which sells the name and passes your details to the registry. The registry’s website lists the registrars it works with.
+A .bh name or a .com.bh name
+There are two kinds of .bh address.
+A second-level name , such as yourcompany.bh. The registry says .bh and the Arabic domain are open to the public, and that you do not need to live in Bahrain to register one.
+A third-level name , such as yourcompany.com.bh. These sit under a category, and each category has its own eligibility rules. The registry’s FAQ summarizes them:
+com.bh for businesses
+biz.bh and cc.bh for businesses registered in Bahrain
+net.bh for telecom and IT providers registered in Bahrain
+org.bh for organizations licensed in Bahrain
+edu.bh for educational institutes operating in Bahrain
+info.bh for information service providers in Bahrain
+name.bh and me.bh for citizens or residents of Bahrain
+The FAQ describes com.bh as open to businesses worldwide. The registry’s Rules, however, list a commercial registration or trademark certificate as the document for it, so have one ready.
+Names can be up to 63 characters long and use only letters, digits and hyphens, with no hyphen at the start or end.
+What documents you need
+The Rules of Domain Names of the Kingdom of Bahrain set out the documents for each third-level category. For the ones companies use most:
+.com.bh and .biz.bh: a valid commercial registration certificate, or a trademark or intellectual property registration certificate
+.cc.bh: a commercial registration issued by the Ministry of Industry and Commerce, or a Bahrain trademark or intellectual property registration
+.net.bh: a valid commercial registration certificate
+.org.bh: a registration certificate, incorporation resolutions or other proof from the competent authority
+.name.bh and .me.bh: a Bahraini passport or Bahraini ID card
+The Rules say the registrar must check that an application meets the requirements before submitting it, and that a third-level application is decided within seven days. Fees are not refunded if it is rejected.
+The owner of a third-level name must also keep meeting the requirements for the whole term. The authority can ask for proof, give the owner 30 days to respond, and suspend or cancel the name if they do not. A lapsed commercial registration can put the domain at risk.
+How to register, step by step
+Check the name is free on the registry’s site or with a registrar.
+Choose an accredited registrar from the registry’s list.
+Register in the company’s name , with true and complete contact details. The FAQ is clear that you cannot use the registrar’s address in place of your own.
+Agree to the TRA’s rules and terms , and pay the registrar.
+Choose the term. Names are registered for one to five years.
+Send the documents if you chose a third-level name.
+Point the domain at your website and email.
+Who should own the domain
+This is the part that matters most, and where many companies find a problem years later.
+The registry calls the registrant the “Registered Holder”: the person or organization entitled to use the domain. Whoever is named there controls it. ICANN, which coordinates domain names worldwide, states in its guidance for registrants that the registrant assumes sole responsibility for the registration and use of the domain name.
+ICANN also advises against listing website designers, hosting providers or any other third parties as the registrant. It happens all the same. A designer registers the name for convenience, under their own name or their firm’s, and the arrangement works until the relationship ends.
+A few rules for ownership:
+Register in the company’s legal name , matching its commercial registration, never in an employee’s or a supplier’s name.
+Use a company email address for the registration and the registrar account, ideally a shared one that does not leave with a person. ICANN says the email addresses on a registration must be active accounts that you check regularly.
+Give at least two people access to the registrar account, and turn on two-step sign-in if the registrar offers it. ICANN reminds registrants that they are responsible for the security of their domain name.
+Keep the details current. The .bh Rules require the owner to notify the authority and the registrar of any change in contact details within ten days.
+Keep the paperwork. File the registration confirmation, the term and the registrar account details with your other company documents.
+Moving a domain or changing its owner
+The registry recognizes two kinds of transfer. A registrar transfer changes who you buy from. A registrant transfer changes who owns the domain.
+Both rely on an auth code, a transfer code of at least 16 characters mixing letters, digits and special characters. For a registrar transfer, you get the code from your current registrar, give it to the new one and confirm an authorization email. The Rules say a registrar transfer is refused within 60 days of registration, and that neither registrar may charge a fee for it.
+For a registrant transfer, ownership moves when the current holder hands the auth code to the new party, who must meet every eligibility rule for the name. Treat the code like a key and keep it private.
+If a former supplier holds your domain in their name, ask them to transfer it to the company. The FAQ confirms a domain can be reassigned to a new registrant who meets the eligibility criteria, and your registrar can help.
+Renewing before it expires
+This is where .bh domain registration needs ongoing attention. The FAQ says that if renewal is not paid, the domain enters a pending delete status and stops working, and after 45 days it is released for anyone to register. The Rules describe a renewal window after expiry and a retrieval period with extra fees.
+None of that is worth relying on. Once the domain stops working, so do the website and every email address on it.
+To stay safe:
+Register for more than one year where it suits you. The longest term is five years.
+Find the expiry date through your registrar or a WHOIS lookup, and record it with your other renewal dates.
+Make sure renewal notices go to an address someone reads.
+If renewal is automatic, keep the payment details current. ICANN lists this among a registrant’s responsibilities.
+A short checklist
+Decide between a .bh name and a third-level name such as .com.bh
+Have your commercial registration certificate ready for a third-level name
+Register through an accredited registrar, in the company’s legal name
+Use company email addresses that someone checks
+Give two people access, with two-step sign-in
+Record the expiry date and renew well ahead of it
+Keep the auth code private
+Keeping track of domain and other company renewals in Bahrain, so the right person hears in good time, is part of the work we do at Monetize Consulting.
+
+Sources:
+- Bahrain Domain Registry: The Rules of Domain Names of the Kingdom of Bahrain https://register.bh/rules/
+- Bahrain Domain Registry: FAQs https://register.bh/faqs/
+- Bahrain Domain Registry: Home https://register.bh/
+- IANA: Delegation record for .BH https://www.iana.org/domains/root/db/bh.html
+- ICANN: Registrants' Benefits and Responsibilities https://www.icann.org/resources/pages/benefits-2013-09-16-en
+- ICANN: How to protect your domain name against domain hijacking or unauthorized transfers https://icann.org/news/blog/do-you-have-a-domain-name-here-s-what-you-need-to-know-part-4
+
+### Custom software or off-the-shelf: how a Bahrain company should decide
+URL: https://monetizebh.com/insights/custom-software-or-off-the-shelf-bahrain/
+Updated: 2026-12-28
+
+Buying a ready-made system is often the right answer. Building your own makes sense in a narrower set of cases, and a few honest questions tell you which one you are in.
+Most companies reach this question the same way. The spreadsheets have grown, two people keep different versions of the same figures, and someone suggests either buying a system or having one built. Choosing between a ready-made product and custom software in Bahrain comes down to a few questions about how your company works, and they are worth answering before anyone shows you a demo.
+Start with the work, not the software
+Before comparing products, write down how one real job moves through the company, from the first inquiry to the final payment. Note who touches it, what they type, where it waits and where mistakes creep in.
+That one page becomes the test every option has to pass. Without it, the choice tends to go to whichever demo looked best on the day.
+When off-the-shelf is the right answer
+Ready-made software is often the better choice, and it is worth saying plainly.
+Your process is standard. Accounting, payroll, email and basic sales tracking work much the same in most companies, and mature products handle them well.
+The rules change for everyone. Tax is the clearest case. According to the National Bureau for Revenue, Bahrain introduced VAT at 5% from January 1, 2019, and raised the standard rate to 10% from January 1, 2022. A widely used accounting product has to keep up with changes like that for all its customers. A system built only for you needs someone to update it.
+You need it soon. A product you subscribe to is ready far sooner than anything built from scratch.
+The product’s way is better than yours. If adopting its process would improve how you work, that counts in its favor.
+When custom software in Bahrain makes sense
+Building your own makes sense when you would have to change the way you work just to suit a product, and the way you work is part of why customers choose you.
+Signs that point that way:
+Your workflow is your edge. A contractor’s progress billing, cost tracking per job, or an approval chain that changes with the value of a project can be hard to force into a general product.
+Your systems do not talk to each other. Staff type the same details into three places, and the figures never quite agree.
+The workarounds have taken over. The product needs so many spreadsheets around it that the spreadsheets are the real system.
+You need finer control. You want to decide exactly who sees what, and where records are kept.
+The questions that decide it
+Can you take your data out?
+With any option, confirm that you can export all your records in a usable form whenever you choose. A product that makes leaving hard will cost you later, whatever it costs today. With custom software, also agree who owns the code once it is paid for, and put that in the contract.
+Where will the data be kept?
+Many subscription products store data abroad. Bahrain’s Personal Data Protection Law, Law No. 30 of 2018, prohibits transferring personal data outside the Kingdom except in the cases it sets out, such as transfers to countries the authority lists as giving adequate protection.
+The law also says that a company handing processing to another party must choose one that provides sufficient safeguards, with the processing governed by a written contract. Ask any vendor, ready-made or custom, where your staff and customer data will sit.
+Who can see what?
+The same law requires appropriate technical and organizational measures to protect personal data against unauthorized access and disclosure. In practice, that means each person signs in as themselves and sees only what their job needs. Check how finely a product lets you set that up, because many general products offer only a few fixed roles.
+Who looks after it in the years ahead?
+A subscription product’s price, features and terms can change, and you have little say in it. A custom system depends on whoever maintains it. Either way, find out who handles updates and support, what happens if the vendor stops trading, and how you would reach old records years from now.
+What will it cost to run, not just to start?
+Compare the whole cost over several years, not the first invoice. For ready-made software, count the subscriptions per user, the add-ons and the staff time spent on workarounds. For custom software, count the build, the hosting and the support agreement.
+A middle path that often works
+The choice is rarely all or nothing. Many companies keep a standard accounting product and build only the part that makes them different, such as quotations, job costing or approvals, connected to it so nothing is typed twice.
+Building in stages also limits the risk. Start with the part that wastes the most time, use it on real jobs, and commit to the next part only once the first one is working.
+A simple way to decide
+Answer these four questions honestly:
+Does a well-known product already do most of what your written process needs?
+Would working the product’s way make you better, or only different?
+Can you export all your data from it at any time?
+Is the part that does not fit central to how you win and deliver work?
+If the first three answers are yes and the last is no, buy the product. If the last answer is yes, custom software for that part deserves a serious look, built in stages and owned by you.
+Helping companies weigh whether to buy or build, and building custom software where it earns its place, is part of the work we do at Monetize Consulting.
+
+Sources:
+- National Bureau for Revenue: What is VAT https://www.nbr.gov.bh/VAT/what_is_vat
+- Legislation and Legal Opinion Commission: Law No. (30) of 2018 with Respect to Personal Data Protection Law (English reference version) https://www.lloc.gov.bh/FullEn/K3018.docx
+
 ### Spotting a fake supplier invoice email before you pay it
 URL: https://monetizebh.com/insights/spotting-a-fake-supplier-invoice-email/
 Updated: 2026-12-27

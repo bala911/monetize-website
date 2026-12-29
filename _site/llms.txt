@@ -50,6 +50,8 @@ Full text of every service page and article: https://monetizebh.com/llms-full.tx
 
 ## Insights
 
+- [How to register a .bh domain, and who should own it](https://monetizebh.com/insights/how-to-register-a-bh-domain/): A plain guide to .bh domain registration: .bh or .com.bh, who is eligible, the documents, registrars, transfers, renewal, and whose name to register it in.
+- [Custom software or off-the-shelf: how a Bahrain company should decide](https://monetizebh.com/insights/custom-software-or-off-the-shelf-bahrain/): When ready-made software is the right call, when custom software in Bahrain makes sense, and the questions on data, access and cost that decide it.
 - [Spotting a fake supplier invoice email before you pay it](https://monetizebh.com/insights/spotting-a-fake-supplier-invoice-email/): How to spot a fake invoice email from a supplier: how the fraud works, the warning signs, checking the sender, and a payment routine that stops it.
 - [Choosing a web hosting plan for a Bahrain company: what actually matters](https://monetizebh.com/insights/choosing-a-web-hosting-plan-bahrain/): What to look for in web hosting in Bahrain: who owns the account, backups, certificates, supported software, speed for Gulf visitors and where data sits.
 - [How Google decides which local companies to show, and what you control](https://monetizebh.com/insights/how-google-ranks-local-companies/): Google ranks local results on relevance, distance and prominence. What each one means for local search ranking in Bahrain, and the parts you can improve.

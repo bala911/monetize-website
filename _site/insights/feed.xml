@@ -5,9 +5,25 @@
   <link rel="self" href="https://monetizebh.com/insights/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://monetizebh.com/insights/"/>
   <id>https://monetizebh.com/insights/</id>
-  <updated>2026-12-27T00:00:00+03:00</updated>
+  <updated>2026-12-29T00:00:00+03:00</updated>
   <author><name>Monetize Consulting</name><uri>https://monetizebh.com/</uri></author>
   <icon>https://monetizebh.com/favicon.png</icon>
+  <entry>
+    <title>How to register a .bh domain, and who should own it</title>
+    <link rel="alternate" href="https://monetizebh.com/insights/how-to-register-a-bh-domain/"/>
+    <id>https://monetizebh.com/insights/how-to-register-a-bh-domain/</id>
+    <published>2026-12-29T00:00:00+03:00</published>
+    <updated>2026-12-29T00:00:00+03:00</updated>
+    <summary>A plain guide to .bh domain registration: .bh or .com.bh, who is eligible, the documents, registrars, transfers, renewal, and whose name to register it in.</summary>
+  </entry>
+  <entry>
+    <title>Custom software or off-the-shelf: how a Bahrain company should decide</title>
+    <link rel="alternate" href="https://monetizebh.com/insights/custom-software-or-off-the-shelf-bahrain/"/>
+    <id>https://monetizebh.com/insights/custom-software-or-off-the-shelf-bahrain/</id>
+    <published>2026-12-28T00:00:00+03:00</published>
+    <updated>2026-12-28T00:00:00+03:00</updated>
+    <summary>When ready-made software is the right call, when custom software in Bahrain makes sense, and the questions on data, access and cost that decide it.</summary>
+  </entry>
   <entry>
     <title>Spotting a fake supplier invoice email before you pay it</title>
     <link rel="alternate" href="https://monetizebh.com/insights/spotting-a-fake-supplier-invoice-email/"/>
