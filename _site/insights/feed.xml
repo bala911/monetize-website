@@ -5,9 +5,25 @@
   <link rel="self" href="https://monetizebh.com/insights/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://monetizebh.com/insights/"/>
   <id>https://monetizebh.com/insights/</id>
-  <updated>2026-12-29T00:00:00+03:00</updated>
+  <updated>2026-12-31T00:00:00+03:00</updated>
   <author><name>Monetize Consulting</name><uri>https://monetizebh.com/</uri></author>
   <icon>https://monetizebh.com/favicon.png</icon>
+  <entry>
+    <title>WhatsApp Business app or WhatsApp Business API: which one you need</title>
+    <link rel="alternate" href="https://monetizebh.com/insights/whatsapp-business-app-or-api/"/>
+    <id>https://monetizebh.com/insights/whatsapp-business-app-or-api/</id>
+    <published>2026-12-31T00:00:00+03:00</published>
+    <updated>2026-12-31T00:00:00+03:00</updated>
+    <summary>The WhatsApp Business app suits a small team answering by hand. The API suits automation and volume. When the WhatsApp Business API in Bahrain is worth it.</summary>
+  </entry>
+  <entry>
+    <title>Google Business Profile for Bahrain companies: a setup checklist</title>
+    <link rel="alternate" href="https://monetizebh.com/insights/google-business-profile-setup-checklist-bahrain/"/>
+    <id>https://monetizebh.com/insights/google-business-profile-setup-checklist-bahrain/</id>
+    <published>2026-12-30T00:00:00+03:00</published>
+    <updated>2026-12-30T00:00:00+03:00</updated>
+    <summary>A checklist for setting up a Google Business Profile in Bahrain, based on Google’s rules: eligibility, name, address, categories, verification and reviews.</summary>
+  </entry>
   <entry>
     <title>How to register a .bh domain, and who should own it</title>
     <link rel="alternate" href="https://monetizebh.com/insights/how-to-register-a-bh-domain/"/>

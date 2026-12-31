@@ -50,6 +50,8 @@ Full text of every service page and article: https://monetizebh.com/llms-full.tx
 
 ## Insights
 
+- [WhatsApp Business app or WhatsApp Business API: which one you need](https://monetizebh.com/insights/whatsapp-business-app-or-api/): The WhatsApp Business app suits a small team answering by hand. The API suits automation and volume. When the WhatsApp Business API in Bahrain is worth it.
+- [Google Business Profile for Bahrain companies: a setup checklist](https://monetizebh.com/insights/google-business-profile-setup-checklist-bahrain/): A checklist for setting up a Google Business Profile in Bahrain, based on Google’s rules: eligibility, name, address, categories, verification and reviews.
 - [How to register a .bh domain, and who should own it](https://monetizebh.com/insights/how-to-register-a-bh-domain/): A plain guide to .bh domain registration: .bh or .com.bh, who is eligible, the documents, registrars, transfers, renewal, and whose name to register it in.
 - [Custom software or off-the-shelf: how a Bahrain company should decide](https://monetizebh.com/insights/custom-software-or-off-the-shelf-bahrain/): When ready-made software is the right call, when custom software in Bahrain makes sense, and the questions on data, access and cost that decide it.
 - [Spotting a fake supplier invoice email before you pay it](https://monetizebh.com/insights/spotting-a-fake-supplier-invoice-email/): How to spot a fake invoice email from a supplier: how the fraud works, the warning signs, checking the sender, and a payment routine that stops it.

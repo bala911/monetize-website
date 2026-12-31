@@ -1140,6 +1140,127 @@ Start a project
 
 ## Insights
 
+### WhatsApp Business app or WhatsApp Business API: which one you need
+URL: https://monetizebh.com/insights/whatsapp-business-app-or-api/
+Updated: 2026-12-31
+
+Meta offers businesses two ways onto WhatsApp: an app on your phone, and a platform your systems connect to. They work very differently, and the right choice depends on how many messages you handle and what you want to happen automatically.
+Most companies in Bahrain already talk to customers on WhatsApp, often from a staff member’s phone. When the volume grows, the question comes up: is the WhatsApp Business app enough, or do you need the WhatsApp Business API in Bahrain? Meta calls the second option the WhatsApp Business Platform, and the two are built for different jobs. This guide sets out what each one does, how Meta charges for the platform, and how to decide.
+The short answer
+Stay with the WhatsApp Business app if a small team answers messages by hand, customers mostly write to you first, and you do not need WhatsApp connected to your other systems.
+Move to the API if you want messages sent automatically from your website, booking system or accounts, if several people need to work the same number through shared software, or if you send reminders and updates in volume.
+Many companies start with the app and move later. That path is open, as explained below.
+What the WhatsApp Business app gives you
+The app is downloaded from the App Store or Google Play and runs on a phone, much like personal WhatsApp. Meta’s feature page lists what it adds for businesses:
+A business profile with your company details, which Meta describes as a virtual storefront.
+Greeting messages sent automatically to new chats.
+Away messages that reply outside your business hours.
+Quick replies , saved answers to common questions that you send in a few taps.
+Labels to organize and filter customer conversations.
+A catalog of your products and services, with links you can share and a cart so customers can send several items as one order.
+Broadcasts to announce offers to several customers at once.
+For a clinic, a workshop or a small trading company, that covers a great deal. The limits show up as the business grows. Everything is still typed and read by people. The app does not talk to your booking system or accounting software. And the automation stops at greetings and away messages: it cannot look up an order status or confirm an appointment on its own.
+What the WhatsApp Business API does differently
+The platform has no app screen of its own. Meta’s developer documentation describes it as a way to “programmatically message and call on WhatsApp”. Your own systems, or software built for you, send and receive messages through it.
+That opens up the work the app cannot do:
+A booking confirmation goes out the moment an appointment is made on your website.
+A delivery update is sent when an order changes status in your system.
+Incoming messages arrive in your software through webhooks, so they can be routed to sales, accounts or support, answered automatically, or logged against a customer record.
+Several staff can work the same number through a shared inbox, without passing a phone around.
+It also brings rules the app does not have.
+Templates and the 24-hour window
+When a customer messages you, a 24-hour customer service window opens, and each new message from them restarts it. Inside that window you can reply freely. Outside it, Meta allows only template messages. Templates are prepared in advance and, in Meta’s words, “generally require approval” before you can send them. Reminders, order updates and one-time codes are all sent as templates.
+Opt-in
+Meta’s business messaging policy requires opt-in before you message people. A person must have given you their number and agreed to receive messages from your business. Meta says the opt-in must clearly state that the person is agreeing to receive messages and must name the business. It also requires businesses to comply with applicable law, so check what Bahrain law asks of you as well.
+Setup requirements
+To use the platform you need a business portfolio in Meta Business Suite. Each phone number needs a display name, which Meta reviews and can decline. Numbers must be able to receive a call or text to register, and short codes are not supported. Meta also places messaging limits on how many different customers you can reach outside the customer service window in a moving 24-hour period. Those limits are set for the business portfolio as a whole.
+How Meta charges for the WhatsApp Business API in Bahrain
+The app does not use this pricing. The platform does, and Meta changed its model in 2025. This is how Meta describes it today. Meta can change its prices, so check its pricing page before you budget.
+Per message. Since July 1, 2025, Meta charges per message delivered, rather than per conversation. Messages customers send to you are not charged.
+By category. Each message you send falls into one category: marketing, utility, authentication or service. Service messages are ordinary replies to a customer inside the customer service window.
+By country. The rate depends on the category and on the country code of the person receiving the message. Meta publishes its rates by market.
+Free windows. When a customer reaches you through a Click to WhatsApp ad and you respond, Meta says a free window can open for up to seven days, during which it does not charge for marketing, utility, authentication or service messages. Meta also gives each business number a monthly free tier of service messages.
+Recent change. Utility messages sent as replies inside an open customer service window were free from July 1, 2025. Meta began charging for them on October 1, 2026.
+When prices change. Meta says it may update pricing only on the first day of a quarter, up to four times a year, with at least a month’s notice of rate card changes.
+Meta may change any of this again. Build a budget on the categories you will actually send. A company that mostly answers customer questions will spend very differently from one that sends marketing broadcasts.
+Can you keep your number?
+Often, yes. Meta’s documentation says a number already in use on WhatsApp cannot be registered on the platform unless it is deleted from WhatsApp first. There is an exception for the Business app. Meta lets a business onboard its existing WhatsApp Business app account and number to the platform, provided it runs app version 2.24.17 or later, and keep using the app for one-to-one chats.
+That arrangement has conditions worth knowing before you choose it:
+Chat history syncs between the app and the platform, but group chats do not.
+Messages sent from the app stay free. Messages sent through the platform are charged under its pricing.
+After onboarding, broadcast lists are turned off, and features such as the catalog, quick replies and labels are not supported on the platform side.
+Linked devices are unlinked when you move over, and you can link supported ones again. WhatsApp for Windows is not supported.
+Questions that decide it
+How many messages a day does your team handle, and is anyone falling behind?
+Do customers ask the same questions often enough that automatic answers would save real time?
+Do you want messages sent by your website, booking system or accounts without anyone typing them?
+Do several people need to answer from one number at the same time?
+Do you have customers’ opt-in on record, in a form that names your business?
+Have you looked at what the message categories you would send will cost, using Meta’s current rates?
+If most answers are no, the app is the right tool, and it is worth setting up properly with a full profile, quick replies and away messages. If several answers are yes, the API is worth a serious look.
+Setting up the WhatsApp Business Platform for Bahrain companies, from the number to the automated replies and the handover to staff, is part of the WhatsApp automation work we do at Monetize Consulting.
+
+Sources:
+- WhatsApp Business: Business app features https://whatsappbusiness.com/products/business-app-features/?lang=en_US
+- Meta for Developers: WhatsApp Business Platform pricing https://developers.facebook.com/docs/whatsapp/pricing/
+- Meta for Developers: WhatsApp Cloud API overview https://developers.facebook.com/docs/whatsapp/cloud-api/overview
+- Meta for Developers: Business phone numbers https://developers.facebook.com/docs/whatsapp/cloud-api/phone-numbers
+- Meta for Developers: Getting opt-in for WhatsApp https://developers.facebook.com/docs/whatsapp/overview/getting-opt-in
+- Meta for Developers: Onboard WhatsApp Business app users https://developers.facebook.com/documentation/business-messaging/whatsapp/embedded-signup/onboarding-business-app-users
+
+### Google Business Profile for Bahrain companies: a setup checklist
+URL: https://monetizebh.com/insights/google-business-profile-setup-checklist-bahrain/
+Updated: 2026-12-30
+
+Most of what decides whether a Business Profile works is settled while you set it up. This checklist follows Google’s own rules, in the order you meet them.
+When someone in Bahrain looks your company up on Google, the panel with your address, hours, photos and reviews is your Business Profile. Setting up a Google Business Profile in Bahrain is not complicated, but small mistakes at the start, such as a keyword added to the name or a mailbox used as the address, can keep a profile from showing or get it suspended. This checklist follows Google’s own help pages, in the order you will meet each step.
+Check that you are eligible
+Google says a business can have a profile if it has a physical location that customers can visit, or if it travels to customers where they are. A few common setups do not qualify:
+Virtual offices. A rented address where you do not actually work is not eligible.
+P.O. boxes. Google does not accept them, or remote mailboxes, as an address.
+Co-working spaces. These are allowed only if the office has clear signage, receives customers during business hours and is staffed by your business during those hours.
+The Google Business Profile in Bahrain checklist
+1. The name
+Use the name on your signboard and letterhead, and nothing else. Google does not allow marketing taglines, phone numbers, web addresses, service descriptions or location details in the name. Legal terms such as W.L.L. are allowed only if you can show that the business uses them consistently in the real world.
+One rule matters a great deal here: Google says not to repeat the same name in several scripts or languages. A profile named in English and Arabic side by side breaks it.
+2. The address or service area
+Enter the precise address of the place you work. If you show your address, Google expects permanent signage with your business name there. If Google cannot find the address, you can place a pin on the map yourself.
+If you travel to customers instead of receiving them, Google’s rule is one profile for your central office, with a service area set and the address hidden. It says the service area generally should not reach more than about two hours of driving from your base. A business that does both, such as a workshop that also sends technicians out, can show its address and set a service area.
+3. Categories
+Your primary category should be the most specific one that fits. Google’s own example is choosing “Nail salon” rather than “Salon”. It also states that the categories you select affect your local ranking.
+Add a few additional categories only for genuine departments or services. Google says not to pick a category for every product or service, and to choose categories that describe what the business is, not everything it sells. Changing a category later may mean verifying the business again.
+4. Phone, website and hours
+Phone. Use a local number for that location where you can, not a central call center. The number must be under your direct control, and premium-rate numbers are not accepted.
+Website. Link to a site that represents this business. Google does not allow links that redirect elsewhere, including to a social media page.
+Hours. Enter the hours customers can reach you, and set special hours for public holidays. Google says businesses that work only by appointment should not list hours.
+Verification
+Google decides which verification methods you are offered, and you may need more than one:
+A code by phone call or text. An automated phone menu will not receive it.
+Instructions by email.
+A live video call with a Google representative, available only during your business hours.
+A recorded video showing your location and that you manage the business. Google recommends this when your business is eligible.
+A postcard with a code, which is not available to every business. Google says most codes arrive within 14 days and that codes expire after 30 days.
+If you are waiting for a postcard, do not edit your name, address or category, and do not request a new code, or the mailed code stops working. Google reviews a verification for up to five business days. Google also says it will never ask you for your verification code. Keep it private, even from people who manage the profile for you.
+Photos and videos
+Photos: JPG or PNG, between 10 KB and 5 MB, ideally 720 by 720 pixels and at least 250 by 250.
+Videos: up to 30 seconds, up to 75 MB, and 720p or higher.
+Photos should be in focus, well lit and free of heavy filters. Google also notes that your chosen cover photo is not guaranteed to appear first. If it is poor quality, a customer’s photo may be shown instead.
+Reviews: what is allowed
+You can ask customers for reviews by sharing a Google link or QR code.
+Google’s content policy is strict about the rest. You may not offer discounts, free goods or payment for a review. You may not ask only happy customers, or discourage negative reviews. Reviews from staff are a conflict of interest, and the policy names current or former employment. You also may not set staff a target number of reviews or pressure customers to write one while they are on your premises.
+Reply to reviews briefly and politely. Google advises keeping replies conversational rather than promotional, apologizing where it is warranted, and never sharing a reviewer’s private information.
+After it goes live
+Keep one profile per location, since Google says duplicates cause problems on Maps and Search. Update your hours before each public holiday, and add new photos as your work changes.
+If you would like your profile set up or checked against Google’s rules, that is part of the search work we do at Monetize Consulting.
+
+Sources:
+- Google Business Profile Help: Guidelines for representing your business on Google https://support.google.com/business/answer/3038177
+- Google Business Profile Help: Verify your business on Google https://support.google.com/business/answer/7107242
+- Google Business Profile Help: Tips to choose a business category https://support.google.com/business/answer/7249669
+- Google Business Profile Help: Add or edit photos and videos https://support.google.com/business/answer/6103862
+- Google Business Profile Help: Tips to get more reviews https://support.google.com/business/answer/3474122
+- Google Maps User Contributed Content Policy: Prohibited and restricted content https://support.google.com/contributionpolicy/answer/7400114
+
 ### How to register a .bh domain, and who should own it
 URL: https://monetizebh.com/insights/how-to-register-a-bh-domain/
 Updated: 2026-12-29
